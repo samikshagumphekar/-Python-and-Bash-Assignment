@@ -1,0 +1,4 @@
+Python and Bash Assignment
+Name: Samiksha
+Topic: File Handling in Python
+Learning DevOps Programming
